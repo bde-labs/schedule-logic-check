@@ -1,0 +1,14 @@
+pred,succ,type,lag_wd
+M0,T1,FS,0
+T1,T2,FS,0
+T2,T3,FS,0
+T3,T4,FS,0
+T4,T5,FS,0
+T2,T6,FS,0
+T6,T7,FS,0
+T7,T8,FS,0
+T8,T9,FS,0
+T9,T10,FS,0
+T10,T11,FS,0
+T11,M9,FS,0
+T5,M9,FS,0
